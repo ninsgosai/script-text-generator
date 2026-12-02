@@ -1,0 +1,10 @@
+{
+  "source": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+  "cache_path": "C:\\Users\\Admin\\.cache\\shakespeare\\input.txt",
+  "total_characters": 1115394,
+  "unique_characters": 65,
+  "vocabulary_size": 65,
+  "sequence_length": 100,
+  "stride": 3,
+  "train_fraction": 0.9
+}
